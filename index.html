@@ -3,6 +3,6 @@
 <a id="go" href="#">▶️ Go</a><p id="m"></p>
 <script>
 var d=new URLSearchParams(location.search).get('d')||'';
-if(/^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(d)){var u='truckerpath://cal_route?daddr='+d;document.getElementById('go').href=u;document.getElementById('m').textContent=d;location.href=u;}
+if(/^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(d)){var u='truckerpath://cal_route?daddr='+d;document.getElementById('go').href=u;document.getElementById('m').textContent='Сначала открой Trucker Path, потом жми Go';}
 else{document.getElementById('m').textContent='нет координат';}
 </script></body></html>
